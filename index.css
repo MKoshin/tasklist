@@ -1,0 +1,41 @@
+.titulo{
+    display: flex;
+    color: blueviolet;
+    justify-content:space-evenly;
+    height: 100px;
+
+}
+.flex{
+    display: flex;
+    justify-content: center;
+}
+.bg-danger{
+    background-color: red;
+}
+.borda{
+    background-color: rgba(168, 219, 240, 0.219);
+}
+.mx-1{
+    width: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.column{
+    flex-direction: column;
+}
+.letratamanho{
+    color: rgb(245, 245, 245);
+    font-size: 20px;
+    min-width: 20px;
+    min-height: 20px;
+    margin-right: 5px;
+    text-shadow: 1px 1px 3px #666, -1px -1px 3px #fff, 1px
+1px #666, -1px -1px #fff
+}
+.input-tamanho{
+    height: 20px;
+    width: 400px;
+    
+}
